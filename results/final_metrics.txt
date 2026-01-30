@@ -1,0 +1,4 @@
+Accuracy: 0.9856
+Precision (Spam): 0.9717
+Recall (Spam): 0.9196
+F1-Score (Spam): 0.9450
